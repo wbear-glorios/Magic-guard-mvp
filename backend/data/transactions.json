@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1760903392544",
+    "userId": "1760903037038",
+    "fromAddress": "0x18E296053CbDF986196903e889b7DcA7A73882F6",
+    "toAddress": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "amount": 1000,
+    "token": "USDT",
+    "walletAge": 500,
+    "transactionCount": 30,
+    "description": "ddd",
+    "analysis": {
+      "riskScore": 0,
+      "riskLevel": "low",
+      "riskFactors": [],
+      "recommendation": "Proceed normally"
+    },
+    "status": "normal",
+    "createdAt": "2025-10-19T19:49:52.544Z"
+  }
+]
